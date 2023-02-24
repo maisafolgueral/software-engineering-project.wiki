@@ -1,3 +1,5 @@
+<img src="https://github.com/maisafolgueral/software-engineering-project/blob/main/ES%20-%20TG1%20-%20DIAGRAMA.png?raw=true"/> <br/>
+
 ### O problema ou oportunidade percebida
 - Motorista particular para mulheres.
 
