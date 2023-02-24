@@ -7,3 +7,6 @@
 |Maisa Folgueral                |32121385            |
 |Raphael Vinicius Costa Alencar |32195451            |
 |Matheus Farias                 |32138271            |
+
+## TG1
+[**Definição de demanda de desenvolvimento**](https://github.com/maisafolgueral/software-engineering-project/wiki/TG1-%7C-Defini%C3%A7%C3%A3o-de-demanda-de-desenvolvimento)
