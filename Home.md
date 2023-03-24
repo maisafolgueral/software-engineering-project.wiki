@@ -10,3 +10,6 @@
 
 ## TG1
 [**Definição de demanda de desenvolvimento**](https://github.com/maisafolgueral/software-engineering-project/wiki/TG1-%7C-Defini%C3%A7%C3%A3o-de-demanda-de-desenvolvimento)
+## TG2
+[**Levantamento de requisitos**](https://github.com/maisafolgueral/software-engineering-project/wiki/TG2-%7C-Levantamento-de-requisitos)
+
