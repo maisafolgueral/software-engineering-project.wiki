@@ -66,7 +66,6 @@
 <td></td>
 <td>2. Sistema apresenta opções de veículos, informando o preço de cada um.</td>
 </tr>
-
 <tr>
 <td>3. Passageira seleciona o modelo do veículo.</td>
 <td></td>
@@ -75,7 +74,6 @@
 <td></td>
 <td>4. Sistema apresenta tela de busca por motoristas. <br/> 5. Sistema busca por motoristas próximas ao local de embarque da passageira. <br/> 6. Sistema apresenta tela para motorista aceitar viagem.</td>
 </tr>
-
 <tr>
 <td>7. Uma motorista aceita a solicitação da viagem.</td>
 <td></td>
@@ -105,8 +103,12 @@
 <td>5. Sistema não encontra motoristas disponíveis após determinado período de busca. <br/> 5.1. Sistema apresenta uma tela solicitando que a passageira tente novamente após algum tempo.</td>
 </tr>
 <tr>
-<td>6. A passageira aperta o botão confirmar.</td>
-<td>7. Sistema retorna para a tela principal.</td>
+<td>5.2. A passageira aperta o botão confirmar.</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>5.3. Retorna ao passo 1.</td>
 </tr>
 <tbody>
 </table>
@@ -116,7 +118,59 @@
 <table>
 <thead>
 <tr>
-<th colspan="2">Fluxo de exceção - Motorista cancela a viagem</th>
+<th colspan="2">Fluxo alternativo - Passageira solicita uma viagem com um animal de estimação</th>
+</tr>
+<tr>
+<th>Ator</th>
+<th>Sistema</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3.1. Passageira opta por uma viagem com um animal de estimação.</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>3.2. Sistema exibe uma mensagem à passageira informando que a viagem será feita com um animal de estimação e que pode haver uma taxa adicional. <br/> 3.3. Continua no passo 4.</td>
+</tr>
+<tbody>
+</table>
+
+<br/>
+
+<table>
+<thead>
+<tr>
+<th colspan="2">Fluxo de exceção - Informação incorreta</th>
+</tr>
+<tr>
+<th>Ator</th>
+<th>Sistema</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.1. Passageira informa localização incorreta.</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>1.2. Sistema exibe uma mensagem informando que a localização é inválida.</td>
+</tr>
+<tr>
+<td>1.3. Passageira corrige a localização. <br/> 1.4. Continua no passo 2.</td>
+<td></td>
+</tr>
+<tbody>
+</table>
+
+<br/>
+
+<table>
+<thead>
+<tr>
+<th colspan="2">Fluxo de exceção - Problemas técnicos de processamento</th>
 </tr>
 <tr>
 <th>Ator</th>
@@ -126,6 +180,10 @@
 <tbody>
 <tr>
 <td></td>
+<td>5.1. Sistema não consegue processar a solicitação de viagem por problemas técnicos.</td>
+</tr>
+<tr>
+<td>5.2. Retorna ao passo 1.</td>
 <td></td>
 </tr>
 <tbody>
