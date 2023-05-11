@@ -3,48 +3,119 @@
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1f0e77a1-7fff-a2b4-424e-52d6a0d1aa06"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Elementos de Formulário | Descrição
--- | --
-Nome | Entregar Pedido
-Ator(es) | Entregador (principal), Cliente (secundário)
-Sumário | A pizza é enviada ao entregador e é informado ao sistema que a pizza está a caminho, sendo esse processo completado com o recebimento da pizza pelo cliente e a confirmação da entrega tanto pelo entregador quanto pelo cliente.
-Pré-Condição | O pedido deve ser previamente preparado pela pizzaria e entregue ao entregador, estado do sistema passa a ser “Pedido a caminho”
-Pós-Condição | Entregador deve entregar o pedido ao cliente e tanto o cliente quanto o entregador devem confirmar a entrega no sistema.
-Fluxo de Eventos | 1. O entregador recebe o pedido e checa os itens desse pedido. Uma página de confirmação é apresentada na tela do dispositivo do entregador. Caso tudo esteja correto, ele confirma. Caso o contrário, devolve o pedido à pizzaria e espera até que o pedido seja montado da maneira correta.
--| 2. A rota do entregador até o destino é exibida na tela do dispositivo do entregador com um botão de "Iniciar Entrega". Quando o botão é clicado, inicia o contador de tempo de entrega. 
--| 3. Enquanto a pizza não for entregue, o sistema atualiza as informações sobre a localização do entregador e quanto tempo resta para que a pizza chegue ao seu destino.
--| 4. Quando o entregador se aproximar do destino, a tela do dispositvo do entregador dá um zoom na sua posição no mapa da rota de entrega e apresenta um botão de "Entregador chegou!". Quando o entregador clicar nesse botão, o sistema informa ao dispositivo do cliente que a entrega chegou no endereço solicitado e está esperando que o cliente a receba.
--| 5. Uma mensagem de confirmação de entrega é mostrada para o cliente e para o entregador.
--| 6. Tanto o entregador quanto o cliente confirmam para o sistema que a pizza foi entregue. 
--| 7. Por fim, o sistema atualiza o estado do pedido para “Pedido entregue”.
-Ponto de Inclusão | Não há
-Ponto de Extensão | Não há
+<table>
+<thead>
+<tr>
+<th>Elementos de Formulário</th>
+<th>Descrição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nome</td>
+<td>Solicitar viagem</td>
+</tr>
+<tr>
+<td>Ator(es)</td>
+<td>Passageira (principal), Motorista (secundário)</td>
+</tr>
+<tr>
+<td>Sumário</td>
+<td>A passageira consegue solicitar uma viagem para um determinado destino.</td>
+</tr>
+<tr>
+<td>Pré-condição</td>
+<td>A passageira informou o local de embarque, destino e modelo de veículo.</td>
+</tr>
+<tr>
+<td>Pós-condição</td>
+<td>A motorista aceitou a solicitação e passageira está aguardando no local de embarque.</td>
+</tr>
+<tr>
+<td>Ponto de Inclusão</td>
+<td>Não há</td>
+</tr>
+<tr>
+<td>Ponto de Extensão</td>
+<td>Não há</td>
+</tr>
+<tbody>
+</table>
+
+<br/>
+
+<table>
+<thead>
+<tr>
+<th colspan="2">Fluxo principal</th>
+</tr>
+<tr>
+<th>Ator</th>
+<th>Sistema</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Passageira informa local de embarque e destino.</td>
+<td>2. Sistema apresenta opções de veículos, informando o preço de cada um.</td>
+</tr>
+<tr>
+<td>3. Passageira seleciona o modelo do veículo.</td>
+<td>4. Sistema apresenta tela de busca por motoristas. <br/> 5. Sistema busca por motoristas próximas ao local de embarque da passageira. <br/> 6. Sistema apresenta tela para motorista aceitar viagem.</td>
+</tr>
+<tr>
+<td>7. Uma motorista aceita a solicitação da viagem.</td>
+<td>8. Sistema envia as informações da motorista para a passageira solicitante.</td>
+</tr>
+<tr>
+<td colspan="2" align="center">9. Caso de uso encerrado.</td>
+</tr>
+<tbody>
+</table>
 
 </div></b><!--EndFragment-->
 </body>
 </html>
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1f0e77a1-7fff-a2b4-424e-52d6a0d1aa06"><div dir="ltr" style="margin-left:0pt;" align="left">
+<br/>
 
-Fluxo de Eventos Alternativo | 
--- | --
--| 4. Pizza não chegou ao destino em menos de 1 hora
--| 4.1 O sistema informa ao cliente e à pizzaria o tempo decorrido e pergunta ao cliente se deseja cancelar a entrega.
--| 4.2.1 Cliente deseja cancelar a entrega
--| 4.2.1.1 O sistema informa à pizzaria e ao próprio cliente que a entrega foi cancelada e efetuará um reembolso ao cliente se o pagamento tiver sido realizado;
--| 4.2.1.2 Sistema cancela o pedido e atualiza o estado do pedido para “Pedido cancelado”.
--| 4.2.2 Cliente opta por esperar a entrega
--| 4.2.2.1 Sistema segue para o passo 3 
--| 6. Uma das partes não confirmou a entrega da pizza.
--| 6.1 Sistema verifica qual usuário não confirmou a entrega.
--| 6.2. A parte que não confirmou recebe uma notificação que o pedido foi entregue, pedindo novamente a confirmação. 
--| 6.3 Se há uma resposta de que a pizza não foi entregue, o sistema encaminha o contato da pizzaria a parte que não confirmou, para que esta contate o suporte.
--| 6.4 Se há a confirmação da parte faltante, segue para o passo 5.
-</div></b><!--EndFragment-->
-</body>
-</html>
+<table>
+<thead>
+<tr>
+<th colspan="2">Fluxo principal</th>
+</tr>
+<tr>
+<th>Ator</th>
+<th>Sistema</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tbody>
+</table>
+
+<br/>
+
+<table>
+<thead>
+<tr>
+<th colspan="2">Fluxo alternativo</th>
+</tr>
+<tr>
+<th>Ator</th>
+<th>Sistema</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tbody>
+</table>
 
 ### Diagrama de domínio
 
