@@ -17,6 +17,16 @@ Fluxo de Eventos | 1. O entregador recebe o pedido e checa os itens desse pedido
 -| 5. Uma mensagem de confirmação de entrega é mostrada para o cliente e para o entregador.
 -| 6. Tanto o entregador quanto o cliente confirmam para o sistema que a pizza foi entregue. 
 -| 7. Por fim, o sistema atualiza o estado do pedido para “Pedido entregue”.
+Ponto de Inclusão | Não há
+Ponto de Extensão | Não há
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1f0e77a1-7fff-a2b4-424e-52d6a0d1aa06"><div dir="ltr" style="margin-left:0pt;" align="left">
 Fluxo de Eventos Alternativo | 4. Pizza não chegou ao destino em menos de 1 hora
 -| 4.1 O sistema informa ao cliente e à pizzaria o tempo decorrido e pergunta ao cliente se deseja cancelar a entrega.
 -| 4.2.1 Cliente deseja cancelar a entrega
@@ -29,9 +39,6 @@ Fluxo de Eventos Alternativo | 4. Pizza não chegou ao destino em menos de 1 hor
 -| 6.2. A parte que não confirmou recebe uma notificação que o pedido foi entregue, pedindo novamente a confirmação. 
 -| 6.3 Se há uma resposta de que a pizza não foi entregue, o sistema encaminha o contato da pizzaria a parte que não confirmou, para que esta contate o suporte.
 -| 6.4 Se há a confirmação da parte faltante, segue para o passo 5.
-Ponto de Inclusão | Não há
-Ponto de Extensão | Não há
-
 </div></b><!--EndFragment-->
 </body>
 </html>
