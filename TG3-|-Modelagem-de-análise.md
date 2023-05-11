@@ -27,7 +27,10 @@ Ponto de Extensão | Não há
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1f0e77a1-7fff-a2b4-424e-52d6a0d1aa06"><div dir="ltr" style="margin-left:0pt;" align="left">
-Fluxo de Eventos Alternativo | 4. Pizza não chegou ao destino em menos de 1 hora
+
+Fluxo de Eventos Alternativo | 
+-- | --
+-| 4. Pizza não chegou ao destino em menos de 1 hora
 -| 4.1 O sistema informa ao cliente e à pizzaria o tempo decorrido e pergunta ao cliente se deseja cancelar a entrega.
 -| 4.2.1 Cliente deseja cancelar a entrega
 -| 4.2.1.1 O sistema informa à pizzaria e ao próprio cliente que a entrega foi cancelada e efetuará um reembolso ao cliente se o pagamento tiver sido realizado;
