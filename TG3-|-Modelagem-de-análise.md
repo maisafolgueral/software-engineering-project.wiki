@@ -193,5 +193,6 @@
 </html>
 
 ### Diagrama de domínio
+<img src="https://github.com/maisafolgueral/software-engineering-project/blob/main/ES%20-%20TG3%20-%20DIAGRAMA.png?raw=true"/> <br/>
 
 ### Diagrama de sequência
