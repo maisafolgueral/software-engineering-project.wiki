@@ -93,8 +93,8 @@
 <th colspan="2">Fluxo alternativo - Sistema não encontra motoristas próximas</th>
 </tr>
 <tr>
-<th>Ator</th>
-<th>Sistema</th>
+<th>Ações do Ator</th>
+<th>Ações do Sistema</th>
 </tr>
 </thead>
 <tbody>
@@ -121,8 +121,8 @@
 <th colspan="2">Fluxo alternativo - Passageira solicita uma viagem com um animal de estimação</th>
 </tr>
 <tr>
-<th>Ator</th>
-<th>Sistema</th>
+<th>Ações do Ator</th>
+<th>Ações do Sistema</th>
 </tr>
 </thead>
 <tbody>
@@ -145,8 +145,8 @@
 <th colspan="2">Fluxo de exceção - Informação incorreta</th>
 </tr>
 <tr>
-<th>Ator</th>
-<th>Sistema</th>
+<th>Ações do Ator</th>
+<th>Ações do Sistema</th>
 </tr>
 </thead>
 <tbody>
@@ -173,8 +173,8 @@
 <th colspan="2">Fluxo de exceção - Problemas técnicos de processamento</th>
 </tr>
 <tr>
-<th>Ator</th>
-<th>Sistema</th>
+<th>Ações do Ator</th>
+<th>Ações do Sistema</th>
 </tr>
 </thead>
 <tbody>
