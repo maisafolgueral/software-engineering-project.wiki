@@ -196,4 +196,4 @@
 <img src="https://github.com/maisafolgueral/software-engineering-project/blob/main/ES%20-%20TG3%20-%20DIAGRAMA%20DOMINIO.png?raw=true"/> <br/>
 
 ### Diagrama de sequência
-<img src="https://github.com/maisafolgueral/software-engineering-project/blob/main/ES%20-%20TG3%20-%20DIAGSEQU.png?raw=true"/> <br/>
+<img src="https://github.com/maisafolgueral/software-engineering-project/blob/main/ES%20-%20TG3%20-%20DIAGRAMA%20SEQUENCIA.png?raw=true"/> <br/>
