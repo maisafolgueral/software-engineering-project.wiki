@@ -17,3 +17,5 @@
 ## TG3
 [**Modelagem de análise**](https://github.com/maisafolgueral/software-engineering-project/wiki/TG3-%7C-Modelagem-de-an%C3%A1lise)
 
+## TG4
+[**Testes**](https://github.com/maisafolgueral/software-engineering-project/wiki/TG4-%7C-Testes)
