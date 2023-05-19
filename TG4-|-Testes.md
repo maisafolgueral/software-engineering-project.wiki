@@ -6,8 +6,10 @@
 ### Identificação das classes de equivalência 
 - Válidas: 1-3, 4-6, 7-9, 10-12
 - Inválidas: <1, >12
-<br/>
 
+### Classes de Saída e Entrada relacionadas
+- Saídas: Verde (1-3, 10-12), Amarela (4-6), Vermelha (7-9), Mês inválido (<1, >12)
+<br/>
 
 
 |Entrada                        |Saída Esperada      |
