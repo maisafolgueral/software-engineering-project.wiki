@@ -4,7 +4,7 @@
 Método utilizado: Particionamento de equivalências <br/>
 Teste: Verificação do mês de cálculo (definição da bandeira e multiplicador da tarifa) <br/>
 
-![range](https://github.com/maisafolgueral/software-engineering-project/assets/83461020/0351b78e-65e0-4598-9548-06d681549820)
+[range](https://media.discordapp.net/attachments/1078442898074374276/1109264950339321937/image.png?width=838&height=108)
 
 ### Identificação das classes de equivalência 
 - Válidas: 1-3, 4-6, 7-9, 10-12
